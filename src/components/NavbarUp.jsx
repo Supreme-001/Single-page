@@ -10,10 +10,10 @@ const NavbarUp = () => {
       <div className="container-fluid px-4 ">
         <div className="d-flex justify-content-end align-items-center gap-4 py-2 top-nav">
 
-          <a href="#" className="top-link">
+          <Link to="/login" className="top-link">
             <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iY3VycmVudENvbG9yIiB2aWV3Qm94PSIwIDAgMTYgMTYiPjxwYXRoIGZpbGw9ImN1cnJlbnRDb2xvciIgZD0iTTEwLjA4NSA3LjMxMmEzLjUgMy41IDAgMSAwLTQuMTY5IDBDMi44MjEgOC4yODQgMSAxMS4zOCAxIDE0LjV2LjVoMTR2LS41YzAtMy4xMi0xLjgyMi02LjIxNi00LjkxNS03LjE4OE01LjUgNC41YTIuNSAyLjUgMCAxIDEgNSAwIDIuNSAyLjUgMCAwIDEtNSAwTTggOGMzLjQ3NSAwIDUuNzYzIDIuODM1IDUuOTgzIDZIMi4wMTdDMi4yMzcgMTAuODM1IDQuNTI1IDggOCA4Ij48L3BhdGg+PC9zdmc+" alt="" />
             Sign in
-          </a>
+          </Link>
 
           <Link to="/contact" className="top-link">
             <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iY3VycmVudENvbG9yIiB2aWV3Qm94PSIwIDAgMTYgMTYiPjxwYXRoIGZpbGw9ImN1cnJlbnRDb2xvciIgZD0iTTMuNzM5LjE2NSA4LjA0MiA0LjE2IDUuNzIgNi40ODFsMy45MDggMy45MDggMi4zMjEtMi4zMiA0LjAyIDQuMzI5LS43MzMuNzA3Yy0yLjA3OCAyLjAwNC01LjI1IDIuNjMtNy42NjguODQ2QTI2IDI2IDAgMCAxIDQuNjYgMTEuNDVhMjIgMjIgMCAwIDEtMi44MjgtMy41Qy4yNTggNS41NDUgMS4wNiAyLjU0NCAzLjEyLjcxNXptLS4wMTQgMS4zNUMxLjk5IDMuMSAxLjQ0MyA1LjUzIDIuNjY5IDcuNDAyYTIxIDIxIDAgMCAwIDIuNjk4IDMuMzQyYy45Ni45NiAxLjkxOSAxLjc1NiAyLjc5NiAyLjQwNCAxLjkzNCAxLjQyNyA0LjU2NC45ODkgNi4zOC0uNzYybC4wMjctLjAyNi0yLjY0Ny0yLjg1LTIuMjk0IDIuMjk1TDQuMzA2IDYuNDhsMi4yOTUtMi4yOTR6Ij48L3BhdGg+PC9zdmc+" alt="" />
